@@ -13,3 +13,10 @@ A Python CLI tool that fetches live GitHub repository data using the GitHub REST
 2. `venv\Scripts\activate`
 3. `pip install -r requirements.txt`
 4. `python main.py`
+
+ ##  Technologies Used
+- Python
+- GitHub REST API
+- JSON
+- Object-Oriented Programming (OOP)
+
